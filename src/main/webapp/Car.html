@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Car Registration</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+        margin: 0;
+        padding: 0;
+    }
+
+    .form-container {
+        border: 2px solid black;
+        width: 400px;
+        margin: 50px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .form-container h1 {
+        text-align: center;
+        text-decoration: underline;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    label {
+        font-weight: bold;
+        color: #444;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+        border: none;
+        border-radius: 10px;
+        padding: 12px;
+        background: linear-gradient(135deg, #00c6ff, #0072ff);
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button[type="submit"]:hover {
+        background: linear-gradient(135deg, #0072ff, #00c6ff);
+        transform: scale(1.05);
+    }
+
+    /* Go Back Button */
+    .go-back {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: linear-gradient(135deg, #ff512f, #dd2476);
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .go-back a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+    }
+
+    .go-back:hover {
+        background: linear-gradient(135deg, #dd2476, #ff512f);
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Car Registration</h1>
+    
+    <form action="CarReg" method="post">
+        <label>
+            Car Name: 
+            <input type="text" name="carname" required>
+        </label>
+
+        <label>
+            Car Model: 
+            <input type="text" name="carmodel" required>
+        </label>
+
+        <label>
+            Car No: 
+            <input type="text" name="carno" required>
+        </label>
+
+        <label>
+            Car Price/hour: 
+            <input type="number" name="carprice" required>
+        </label>
+
+        <label>
+            Owner Name: 
+            <input type="text" name="ownername" required>
+        </label>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<!-- Go Back Button -->
+<button class="go-back">
+    <a href="OwnerHome.html">⬅ Go Back</a>
+</button>
+
+</body>
+</html>

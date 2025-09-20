@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Owner Login</title>
+<style>
+body {
+	font-family: 'Segoe UI', sans-serif;
+	background: linear-gradient(135deg, #4facfe, #00f2fe);
+	height: 100vh;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.login-container {
+	background: white;
+	padding: 30px 40px;
+	border-radius: 15px;
+	box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+	width: 350px;
+	text-align: center;
+	animation: fadeIn 0.6s ease-in-out;
+	position: relative;
+}
+
+h1 {
+	color: #333;
+	margin-bottom: 20px;
+}
+
+input {
+	width: 100%;
+	padding: 10px;
+	margin: 10px 0;
+	border-radius: 8px;
+	border: 1px solid #ccc;
+	font-size: 16px;
+}
+
+button {
+	background: linear-gradient(135deg, #4facfe, #00f2fe);
+	color: white;
+	border: none;
+	padding: 12px 20px;
+	width: 100%;
+	font-size: 16px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: 0.3s ease;
+}
+
+button:hover {
+	transform: scale(1.05);
+	background: linear-gradient(135deg, #00f2fe, #4facfe);
+}
+
+@keyframes fadeIn {
+	from {opacity: 0; transform: translateY(-20px);}
+	to {opacity: 1; transform: translateY(0);}
+}
+
+/* Stylish Note Box */
+.note {
+	margin-top: 20px;
+	padding: 12px 15px;
+	border-left: 5px solid #ff9800;
+	background: #fff8e1;
+	border-radius: 8px;
+	font-size: 14px;
+	color: #5d4037;
+	text-align: left;
+	display: flex;
+	align-items: center;
+	box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+	animation: fadeIn 1s ease-in-out;
+}
+
+.note span {
+	font-size: 20px;
+	margin-right: 10px;
+	color: #ff9800;
+}
+
+.note a {
+	color: #1976d2;
+	font-weight: bold;
+	text-decoration: none;
+}
+.note a:hover {
+	text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+	<div class="login-container">
+		<h1>Owner Login</h1>
+		<form action="ownerlogin" method="post">
+			<input type="text" name="name" placeholder="Enter your name">
+			<input type="password" name="pass" placeholder="Enter password">
+			<button type="submit">Login</button>
+		</form>
+
+		<!-- Note Section -->
+		<div class="note">
+			<span>⚠️</span> 
+			<div>
+				Only <b>authorized owners</b> can log in.  
+				<a href="index.jsp">Click Here</a> to return.
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>

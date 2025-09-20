@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QuickCar Rental</title>
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928DAB);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+  }
+
+  /* Card Section */
+  .section {
+    position: relative;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px 30px 80px; /* Extra padding bottom for button space */
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    max-width: 550px;
+    width: 90%;
+    margin-bottom: 25px;
+    transition: all 0.4s ease;
+    text-align: left;
+  }
+
+  .section:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  }
+
+  h1 {
+    font-size: 2.6rem;
+    margin-bottom: 15px;
+    background: linear-gradient(45deg, #ffb347, #ffcc33);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(255,255,255,0.3);
+  }
+
+  p {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+    color: #e0e0e0;
+  }
+
+  /* 3D Button */
+  .btn {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    padding: 16px 34px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(145deg, #0072ff, #00c6ff);
+    box-shadow: 0 6px #004cbf, 0 8px 20px rgba(0, 114, 255, 0.5);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px #004cbf, 0 4px 12px rgba(0, 114, 255, 0.5);
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(145deg, #00c6ff, #0072ff);
+  }
+
+  /* Tip Section */
+  .tip-section {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 18px 22px;
+    border-radius: 14px;
+    max-width: 500px;
+    width: 90%;
+    font-size: 1rem;
+    color: #f1f1f1;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    line-height: 1.6;
+  }
+
+  .tip-section strong {
+    color: #ffeb3b;
+  }
+
+  /* Go Back Button (floating bottom right) */
+  .go-back {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 6px 20px rgba(255, 65, 108, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .go-back a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.95rem;
+  }
+
+  .go-back:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 28px rgba(255, 65, 108, 0.7);
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- Go Back Button -->
+  <button class="go-back"><a href="index.jsp">⬅ Go Back</a></button>
+
+  <!-- View Cars Section -->
+  <div class="section">
+    <h1>🚗 QuickCar Rental</h1>
+    <p>Click below to view all available cars and make your booking in seconds.</p>
+    <form action="seeallcars">
+      <button type="submit" class="btn">View Available Cars</button>
+    </form>
+  </div>
+
+  <!-- Tip Section -->
+  <div class="tip-section">
+    <p><strong>💡 Tip:</strong> Book early to ensure availability during peak hours.</p>
+    <p>📅 Select your start & end date during the booking process.</p>
+  </div>
+
+</body>
+</html>
